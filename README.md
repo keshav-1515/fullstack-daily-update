@@ -1,106 +1,60 @@
-# Full-Stack Daily Update
+# Full-Stack Development Journey
 
-This repository documents what I am learning as I develop my full-stack development skills. I created it to track my daily progress and keep my notes, examples, and key concepts organized so that I can revise them quickly before interviews.
+## About This Repository
+
+This repository documents my journey of learning full-stack development from scratch. My goal is to build a strong foundation in web technologies, understand how applications work internally, and develop practical, real-world projects.
+
+## Learning Objectives
+
+- Understand internet and web fundamentals.
+- Learn frontend development.
+- Explore backend development and server-side programming.
+- Understand databases and database management.
+- Build and test REST APIs.
+- Learn version control using Git and GitHub.
+- Develop and deploy full-stack applications.
+- Improve problem-solving and debugging skills.
 
 ## Learning Roadmap
 
-### Frontend Development
+| Phase | Topic | Status |
+|---|---|---|
+| 1 | Web Fundamentals | Completed |
+| 2 | HTML | Upcoming |
+| 3 | CSS | Upcoming |
+| 4 | JavaScript | Upcoming |
+| 5 | Frontend Development | Upcoming |
+| 6 | Backend Development | Upcoming |
+| 7 | Databases | Upcoming |
+| 8 | Full-Stack Projects | Upcoming |
+| 9 | Deployment | Upcoming |
 
-- HTML5 and semantic HTML
-- CSS3, Flexbox, Grid, and responsive design
-- JavaScript fundamentals and modern ES6+ features
-- DOM manipulation and browser APIs
-- React, components, props, state, and hooks
-- Routing, forms, validation, and API integration
-- Frontend performance and accessibility
+## Daily Learning Progress
 
-### Backend Development
+| Day | Topic | Status |
+|---|---|---|
+| Day 01 | Web Fundamentals | Covered |
+| Day 02 | HTML from Scratch | Upcoming |
 
-- Node.js and Express.js
-- REST API design and development
-- Authentication and authorization
-- Middleware, validation, and error handling
-- File uploads, email, and other backend services
-- Security best practices
-- Testing and API documentation
+## Learning Approach
 
-### Databases
+- Understand concepts before implementation.
+- Practise each concept using independent examples.
+- Explore how technologies work internally.
+- Document technical observations and mistakes.
+- Revisit difficult concepts during practical development.
+- Apply acquired knowledge through projects.
 
-- SQL fundamentals
-- Relational databases and data modeling
-- MongoDB and NoSQL concepts
-- CRUD operations
-- Joins, indexes, aggregation, and query optimization
-- ORMs and ODMs
+## Tools and Technologies
 
-### Tools and Deployment
-
+- Visual Studio Code
+- Google Chrome DevTools
+- Postman
+- Python
 - Git and GitHub
-- Command-line fundamentals
-- Postman and API testing
-- Environment variables and configuration
-- Docker basics
-- CI/CD fundamentals
-- Cloud deployment and monitoring
 
-### Core Computer Science
+## Goal
 
-- Data structures and algorithms
-- Object-oriented programming
-- Operating system fundamentals
-- Computer networks and HTTP
-- Database management systems
-- System design basics
+To become a skilled full-stack developer with a strong understanding of backend development, web technologies, databases, and application architecture.
 
-## Interview Revision
-
-Before an interview, I will use this repository to revise:
-
-- Important concepts and definitions
-- Frequently asked interview questions
-- JavaScript and coding problems
-- React patterns and common pitfalls
-- API, database, and authentication flows
-- Project explanations and technical decisions
-- Short code examples and useful commands
-
-## Daily Update Format
-
-Each daily update can follow this structure:
-
-```markdown
-# Date
-
-## What I learned
-- Topic or concept
-
-## What I built or practiced
-- Exercise, feature, or project work
-
-## Key takeaways
-- Important points to remember
-
-## Problems and solutions
-- Problem:
-- Solution:
-
-## Next steps
-- Topic or task to continue
-```
-
-## Progress Tracker
-
-- [ ] Frontend fundamentals
-- [ ] React
-- [ ] Backend development
-- [ ] Databases
-- [ ] Authentication and security
-- [ ] Testing
-- [ ] Deployment and DevOps basics
-- [ ] Data structures and algorithms
-- [ ] System design basics
-- [ ] Mock interview preparation
-
----
-
-The goal is to learn consistently, build practical projects, and maintain one reliable place for quick interview revision.
+Learning from scratch, one concept at a time.
