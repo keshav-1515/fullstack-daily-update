@@ -20,8 +20,8 @@ This repository documents my journey of learning full-stack development from scr
 | Phase | Topic | Status |
 |---|---|---|
 | 1 | Web Fundamentals | Completed |
-| 2 | HTML | Upcoming |
-| 3 | CSS | Upcoming |
+| 2 | HTML | Fundamentals Covered |
+| 3 | CSS | Fundamentals Covered |
 | 4 | JavaScript | Upcoming |
 | 5 | Frontend Development | Upcoming |
 | 6 | Backend Development | Upcoming |
@@ -33,8 +33,9 @@ This repository documents my journey of learning full-stack development from scr
 
 | Day | Topic | Status |
 |---|---|---|
-| Day 01 | Web Fundamentals | Covered |
-| Day 02 | HTML from Scratch | Upcoming |
+| Day 01 | [Web Fundamentals](Day-01-Web-Fundamentals/README.md) | Covered |
+| Day 02 | [HTML Fundamentals](Day-02-HTML/README.md) | Covered |
+| Day 03 | [CSS Fundamentals](Day-03-CSS/README.md) | Covered |
 
 ## Learning Approach
 
